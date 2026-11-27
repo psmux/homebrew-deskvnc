@@ -19,7 +19,14 @@ cask "deskvnc-support" do
 
   app "DeskVNC Support.app"
 
+  uninstall script: {
+    executable: "#{appdir}/DeskVNC Support.app/Contents/MacOS/boundary",
+    args:       ["--uninstall-login-screen"],
+    sudo:       true,
+  }
+
   zap trash: [
+    "~/Library/Application Support/com.psmux.deskvnc.boundary",
     "~/Library/Application Support/com.psmux.deskvnc.support",
     "~/Library/Caches/com.psmux.deskvnc.support",
     "~/Library/Preferences/com.psmux.deskvnc.support.plist",

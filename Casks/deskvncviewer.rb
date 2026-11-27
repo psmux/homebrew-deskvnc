@@ -20,8 +20,8 @@ cask "deskvncviewer" do
   app "DeskVNCViewer.app"
 
   zap trash: [
-    "~/Library/Application Support/DeskVNCViewer",
     "~/Library/Application Support/com.deskvncviewer.desktop",
+    "~/Library/Application Support/DeskVNCViewer",
     "~/Library/Caches/com.deskvncviewer.desktop",
     "~/Library/HTTPStorages/com.deskvncviewer.desktop",
     "~/Library/Preferences/com.deskvncviewer.desktop.plist",

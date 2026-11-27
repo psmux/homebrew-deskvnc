@@ -6,13 +6,13 @@ A [Homebrew](https://brew.sh) tap for the macOS builds of
 ## Install
 
 ```sh
-brew tap tarasifua/deskvnc
+brew tap psmux/deskvnc
 brew install --cask deskvncviewer    # the viewer app
 brew install --cask deskvnc-support  # the Support app, for helping someone else
 ```
 
 Homebrew asks you to trust a third-party tap the first time, with
-`brew trust tarasifua/deskvnc`.
+`brew trust psmux/deskvnc`.
 
 ## Available casks
 
