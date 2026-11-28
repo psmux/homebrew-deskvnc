@@ -2,8 +2,8 @@
 # this file, so the version and the checksums stay in step with a release.
 
 cask "deskvnc-support" do
-  version "0.36.8"
-  sha256 "349a6005899fc77c38a9e90f67b545411a51c4932b5a184d2c6141f4205734d1"
+  version "0.36.9"
+  sha256 "b635dba031cbb7136c966faa5eb3e468b43eb3101370c4e2a79ab17e3f2d073a"
 
   url "https://github.com/psmux/DeskVNC/releases/download/v#{version}/DeskVNC-Support-macOS.zip"
   name "DeskVNC Support"

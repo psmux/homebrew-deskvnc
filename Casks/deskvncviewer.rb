@@ -2,8 +2,8 @@
 # this file, so the version and the checksums stay in step with a release.
 
 cask "deskvncviewer" do
-  version "0.36.8"
-  sha256 "b9aa0311cbde4d944fd32bb38141896985b8a59d7aabcdc0fa18c77a366ab463"
+  version "0.36.9"
+  sha256 "9a12a54b996e7d8b2de3eecb572445d4b0da9bdc5445e5b7e454c1429148e355"
 
   url "https://github.com/psmux/DeskVNC/releases/download/v#{version}/DeskVNCViewer_#{version}_universal.dmg"
   name "DeskVNC Viewer"
